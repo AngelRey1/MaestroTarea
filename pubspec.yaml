@@ -1,0 +1,58 @@
+name: smart_task_manager
+description: Build a app to management request HTTP
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+  flutter: ^3.35.0
+
+dependencies:
+  bloc: ^9.0.1
+  dio: ^5.4.0
+  dio_smart_retry: ^6.0.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.4.9
+  freezed_annotation: ^2.4.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: ^0.20.2
+  json_annotation: ^4.9.0
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  bloc_test: ^10.0.0
+  build_runner: ^2.4.7
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.5
+  flutter_test:
+    sdk: flutter
+  freezed: ^2.4.6
+  hive_generator: ^2.0.1
+  json_serializable: ^6.7.1
+  mocktail: ^1.0.4
+  very_good_analysis: ^10.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+# Configuración del icono de la app
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#667eea"
+  adaptive_icon_foreground: "assets/icon.png"
+  
+# Configuración del splash screen (usando la misma imagen del icono)
+flutter_native_splash:
+  color: "#667eea"
+  image: assets/icon.png
+  android: true
+  ios: true
+  web: false
